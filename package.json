@@ -23,7 +23,7 @@
 		"husky": "^9.1.7",
 		"turbo": "^2.10.8"
 	},
-	"packageManager": "pnpm@12.24.0",
+	"packageManager": "pnpm@12.25.1",
 	"engines": {
 		"node": ">=22"
 	}
